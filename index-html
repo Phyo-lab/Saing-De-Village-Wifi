@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internet Shop - Village WiFi</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 420px;
+      margin: auto;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    .tagline {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      color: #000;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 12px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+    }
+
+    .price {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: block;
+      text-decoration: none;
+      background: #28a745;
+      color: #fff;
+      padding: 14px;
+      border-radius: 10px;
+      margin-top: 15px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .btn.blue {
+      background: #1877f2;
+    }
+
+    .btn.red {
+      background: #ff0000;
+    }
+
+    .footer {
+      font-size: 12px;
+      opacity: 0.8;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="logo">📶 Internet Shop</div>
+    <div class="tagline">Village WiFi Service • Fast & Stable</div>
+
+    <div class="card">
+      <h3>💰 Internet Packages</h3>
+      <div class="price">
+        1 Hour = 1,000 MMK <br>
+        3 Hours = 2,000 MMK <br>
+        15 Hours = 2,000 MMK <br>
+        ⭐ Monthly Promo Available
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📞 Contact</h3>
+      Hotline: <b>09422097454</b>
+    </div>
+
+    <a class="btn blue" href="https://www.facebook.com">Go to Facebook</a>
+    <a class="btn red" href="https://www.youtube.com">Go to YouTube</a>
+    <a class="btn" href="https://www.google.com">Start Browsing</a>
+
+    <div class="footer">
+      Powered by Solar ☀️ | Starlink 🚀 | Ruijie Network
+    </div>
+
+  </div>
+</body>
+</html>
